@@ -15,6 +15,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Presentation", "Presentatio
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RentACar.WebApi", "Presentation\RentACar.WebApi\RentACar.WebApi.csproj", "{C9D85459-5383-4A86-A0E9-3501E16290F1}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RentACar.Application", "Core\RentACar.Application\RentACar.Application.csproj", "{EF930FD8-DB16-4EA6-AA59-62BAB720DD38}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -33,6 +35,10 @@ Global
 		{C9D85459-5383-4A86-A0E9-3501E16290F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C9D85459-5383-4A86-A0E9-3501E16290F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{C9D85459-5383-4A86-A0E9-3501E16290F1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF930FD8-DB16-4EA6-AA59-62BAB720DD38}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF930FD8-DB16-4EA6-AA59-62BAB720DD38}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF930FD8-DB16-4EA6-AA59-62BAB720DD38}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF930FD8-DB16-4EA6-AA59-62BAB720DD38}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -41,6 +47,7 @@ Global
 		{42FFD532-D4D9-4075-9DA2-5BDC8FC872C3} = {A842317A-980E-4F65-8931-12999DBC65B6}
 		{E453D020-810B-4703-8BF6-DD30CFA5F52F} = {80396E10-0D74-4446-878F-0CA4B158B79D}
 		{C9D85459-5383-4A86-A0E9-3501E16290F1} = {8DEBC294-12D2-4032-B1E3-90EFEAF9B6BE}
+		{EF930FD8-DB16-4EA6-AA59-62BAB720DD38} = {80396E10-0D74-4446-878F-0CA4B158B79D}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {4B09BDBB-497E-4CCE-8536-92164EC8FA7C}

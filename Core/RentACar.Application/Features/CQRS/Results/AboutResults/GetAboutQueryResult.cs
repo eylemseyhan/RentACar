@@ -1,0 +1,17 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace RentACar.Application.Features.CQRS.Results.AboutResults
+{
+    public class GetAboutQueryResult
+    {
+        //The fields I want to appear when listing in the About class.
+        public int AboutID { get; set; }
+        public string Title { get; set; }
+        public string Description { get; set; }
+        public string ImageUrl { get; set; }
+    }
+}
